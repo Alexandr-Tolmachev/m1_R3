@@ -20,11 +20,15 @@ Theorem 4 explains a limit of the classical construction. Under the prescribed m
 
 ## Run the certificates
 
-The commands below mirror Appendix A.1 of the paper. Open a terminal in the repository root, and use Python 3.10 or later. All four checks use the standard library, the included inputs and integer arithmetic. Use Python with assertions enabled (the default). No network connection is required.
+With Git and Python 3.10 or later installed, run the following in a terminal to clone the repository and reproduce the checks in Appendix A.1 of the paper.
 
 ~~~sh
+git clone https://github.com/Alexandr-Tolmachev/m1_R3.git
+cd m1_R3
 python3 reproduce.py
 ~~~
+
+The checks run offline using the Python standard library, the included inputs and integer arithmetic. Leave Python assertions enabled (the default).
 
 To run a single check, use one of these commands.
 
