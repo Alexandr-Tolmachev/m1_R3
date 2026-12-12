@@ -2,6 +2,22 @@
 
 Alexander Tolmachev · [Paper (PDF)](paper.pdf)
 
+## Main result
+
+How much of three-dimensional space can a measurable set occupy if no two of its points are exactly one unit apart? Write $m_1(\mathbb{R}^3)$ for the supremum of the upper densities of such sets. Theorem 3 constructs an open periodic set proving
+
+$$
+m_1(\mathbb{R}^3) \ge 0.099453352.
+$$
+
+Belova and Voronov certified a lower bound of **0.0990344**. Here a convex polytope and its central reflection alternate between triangular layers. With standard hexagonal close-packed centres, the certified density is at least **0.099435444**. Adjusting the distance between layers raises the bound to **0.099453352**.
+
+![Convex component and a vertical section through two adjacent layers, with a gap of width one](component-and-gap.png)
+
+*Figure 2 from the paper. Left: the convex component used in the modified layers. Right: a vertical section through the component and its reflected neighbour. The dashed lines mark the facing cuts; the arrow shows their separation of one unit.*
+
+Theorem 4 explains a limit of the classical construction. Under the prescribed midpoint gaps, the Payne–Coulson density is optimal for periodic close-packed layers if every convex component fits in a ball of radius one half. For face-centred cubic centres, a diameter bound of one already suffices for the same conclusion.
+
 ## Run the certificates
 
 The commands below mirror Appendix A.1 of the paper. Open a terminal in the repository root, and use Python 3.10 or later. All four checks use the standard library, the included inputs and integer arithmetic. Use Python with assertions enabled (the default). No network connection is required.
